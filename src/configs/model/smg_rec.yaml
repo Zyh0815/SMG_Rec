@@ -1,0 +1,1 @@
+hyper_parameters: ['dropout_rate','knn_k','n_ui_layers','reg_weight','cl_loss','social_reg','uu_k','mm_image_weight','keep_edge_ratio','n_uu_layers']
